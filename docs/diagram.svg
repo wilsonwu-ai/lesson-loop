@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d" font-family="'Benton Sans','BentonSans','Public Sans','Helvetica Neue',Arial,sans-serif">
+  <title id="t">lesson-loop: one lesson per failed test, a few retrieved per task</title>
+  <desc id="d">Loop diagram: each task is retrieved for, attempted, graded by a test, distilled into one lesson file only if the test failed, and counted as a win or loss, while consolidate merges and retires lessons at the end of each round, all around one shared folder of lesson files.</desc>
+  <rect x="0" y="0" width="1200" height="720" fill="#F5F7FA"/>
+  <defs>
+    <marker id="m-navy" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto">
+      <polygon points="0 0, 12 5, 0 10" fill="#0A2942"/>
+    </marker>
+    <marker id="m-copper" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto">
+      <polygon points="0 0, 12 5, 0 10" fill="#A8481B"/>
+    </marker>
+    <marker id="m-line" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto">
+      <polygon points="0 0, 12 5, 0 10" fill="#77859A"/>
+    </marker>
+  </defs>
+
+  <!-- ring arrows: circle centre (600,352), radius 240, clockwise -->
+  <g fill="none" stroke-width="2.5">
+    <path d="M700 133.8 A240 240 0 0 1 781.6 195.1" stroke="#0A2942" marker-end="url(#m-navy)"/>
+    <path d="M824.8 268 A240 240 0 0 1 825.2 434.9" stroke="#0A2942" marker-end="url(#m-navy)"/>
+    <path d="M782.4 508 A240 240 0 0 1 701.1 569.7" stroke="#A8481B" marker-end="url(#m-copper)"/>
+    <path d="M500 570.2 A240 240 0 0 1 418.4 508.9" stroke="#0A2942" marker-end="url(#m-navy)"/>
+    <path d="M375.2 436 A240 240 0 0 1 374.8 269.1" stroke="#0A2942" marker-end="url(#m-navy)"/>
+    <path d="M417.6 196 A240 240 0 0 1 498.9 134.3" stroke="#0A2942" marker-end="url(#m-navy)"/>
+  </g>
+
+  <!-- dashed spokes between the stations and the lesson files -->
+  <g fill="none" stroke-width="2" stroke-dasharray="6,5">
+    <path d="M600 302 L600 149" stroke="#77859A" marker-end="url(#m-line)"/>
+    <path d="M600 556 L600 403" stroke="#A8481B" marker-end="url(#m-copper)"/>
+    <path d="M454.4 436 L518.6 399" stroke="#77859A" marker-end="url(#m-line)"/>
+    <path d="M454.4 268 L518.6 305" stroke="#77859A" marker-end="url(#m-line)"/>
+  </g>
+
+  <!-- arrow labels on open canvas, each with a paper mask -->
+  <rect x="610" y="212" width="64" height="24" rx="2" fill="#F5F7FA"/>
+  <text x="642" y="229" fill="#4C5A6B" font-size="15" font-weight="700" letter-spacing="0.9" text-anchor="middle">READ</text>
+  <rect x="610" y="468" width="64" height="24" rx="2" fill="#F5F7FA"/>
+  <text x="642" y="485" fill="#4C5A6B" font-size="15" font-weight="700" letter-spacing="0.9" text-anchor="middle">WRITE</text>
+  <rect x="760" y="540" width="144" height="24" rx="2" fill="#F5F7FA"/>
+  <text x="832" y="557" fill="#A8481B" font-size="15" font-weight="700" letter-spacing="0.9" text-anchor="middle">IF TEST FAILS</text>
+
+  <!-- stations, clockwise from the top -->
+  <rect x="500" y="76" width="200" height="72" rx="6" fill="#FFFFFF" stroke="#0A2942" stroke-width="2"/>
+  <text x="600" y="108" fill="#14212F" font-size="22" font-weight="700" text-anchor="middle">Retrieve</text>
+  <text x="600" y="132" fill="#4C5A6B" font-size="16" text-anchor="middle">top 3 that fit</text>
+
+  <rect x="708" y="196" width="200" height="72" rx="6" fill="#FFFFFF" stroke="#0A2942" stroke-width="2"/>
+  <text x="808" y="228" fill="#14212F" font-size="22" font-weight="700" text-anchor="middle">Attempt</text>
+  <text x="808" y="252" fill="#4C5A6B" font-size="16" text-anchor="middle">agent tries it</text>
+
+  <rect x="708" y="436" width="200" height="72" rx="6" fill="#FFFFFF" stroke="#0A2942" stroke-width="2"/>
+  <text x="808" y="468" fill="#14212F" font-size="22" font-weight="700" text-anchor="middle">Grade</text>
+  <text x="808" y="492" fill="#4C5A6B" font-size="16" text-anchor="middle">a test decides</text>
+
+  <rect x="500" y="556" width="200" height="72" rx="6" fill="#FBEEE3" stroke="#A8481B" stroke-width="2.5"/>
+  <text x="600" y="588" fill="#A8481B" font-size="22" font-weight="700" text-anchor="middle">Distill</text>
+  <text x="600" y="612" fill="#4C5A6B" font-size="16" text-anchor="middle">one per failure</text>
+
+  <rect x="292" y="436" width="200" height="72" rx="6" fill="#FFFFFF" stroke="#0A2942" stroke-width="2"/>
+  <text x="392" y="468" fill="#14212F" font-size="22" font-weight="700" text-anchor="middle">Count</text>
+  <text x="392" y="492" fill="#4C5A6B" font-size="16" text-anchor="middle">wins and losses</text>
+
+  <rect x="292" y="196" width="200" height="72" rx="6" fill="#FFFFFF" stroke="#0A2942" stroke-width="2"/>
+  <text x="392" y="228" fill="#14212F" font-size="22" font-weight="700" text-anchor="middle">Consolidate</text>
+  <text x="392" y="252" fill="#4C5A6B" font-size="16" text-anchor="middle">merge, retire old</text>
+
+  <!-- hub: the shared state -->
+  <rect x="500" y="308" width="200" height="88" rx="6" fill="#0A2942"/>
+  <text x="600" y="346" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">Lesson files</text>
+  <text x="600" y="374" fill="#E6ECF3" font-size="16" text-anchor="middle">none ever deleted</text>
+
+  <!-- kicker -->
+  <text x="48" y="44" fill="#0A2942" font-size="15" font-weight="700" letter-spacing="1.8">ONE LESSON PER FAILED TEST</text>
+
+  <!-- legend strip -->
+  <line x1="48" y1="652" x2="1152" y2="652" stroke="#D5DCE5" stroke-width="1"/>
+  <line x1="48" y1="683" x2="88" y2="683" stroke="#0A2942" stroke-width="2.5"/>
+  <text x="100" y="688" fill="#4C5A6B" font-size="15">task flow</text>
+  <line x1="212" y1="683" x2="252" y2="683" stroke="#A8481B" stroke-width="2.5"/>
+  <text x="264" y="688" fill="#4C5A6B" font-size="15">path from a failed test</text>
+  <line x1="504" y1="683" x2="544" y2="683" stroke="#77859A" stroke-width="2" stroke-dasharray="6,5"/>
+  <text x="556" y="688" fill="#4C5A6B" font-size="15">reads or writes lesson files</text>
+  <text x="852" y="688" fill="#4C5A6B" font-size="15">Consolidate: once per round</text>
+</svg>

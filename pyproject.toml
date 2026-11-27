@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lesson-loop"
+version = "0.1.0"
+description = "A lesson memory for agents: one lesson per failure, only the few that match the next task, and stale advice retired, with no fine-tuning."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Wilson Wu" }]
+dependencies = []
+
+[project.scripts]
+lesson-loop = "lesson_loop.cli:main"
+
+[tool.setuptools]
+packages = ["lesson_loop"]
